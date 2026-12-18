@@ -1,0 +1,246 @@
+@charset "UTF-8";
+
+/* =================================
+   01. RESET
+================================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Document */
+
+html {
+  min-height: 100%;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+}
+
+/* Media */
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img,
+video {
+  height: auto;
+}
+
+/* Forms */
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* Lists */
+
+ul,
+ol {
+  padding-left: 1.5rem;
+}
+
+/* Links */
+
+a {
+  color: inherit;
+}
+
+
+/* =================================
+   02. VARIABLES (:root)
+================================= */
+:root {
+
+  /* Colors */
+  --navy: #18334A;
+  --teal: #2F8C83;
+  --teal-text: #256F68;
+  --coral: #E9785F;
+  --off: #F6F3EC;
+  --white: #FFFFFF;
+  --grey: #536575;
+  --line: #E5E9E6;
+  --border-strong: #7D8D87;
+
+  /* Typography */
+  --font-head: "Manrope", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  --lh-tight: 1.15;
+  --lh-heading: 1.25;
+  --lh-body: 1.6;
+
+  /* Font sizes */
+  --fs-body: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  --fs-small: 0.875rem;
+
+  --fs-h1: clamp(2rem, 1.4rem + 2.8vw, 3.375rem);
+  --fs-h2: clamp(1.75rem, 1.4rem + 1.4vw, 2.75rem);
+  --fs-h3: clamp(1.125rem, 1rem + 0.5vw, 1.5rem);
+
+  --fs-phrase: clamp(2.125rem, 1.25rem + 3vw, 4.25rem);
+  --fs-en-balloon: clamp(1.375rem, 1.1rem + 1.2vw, 2rem);
+
+  /* Layout */
+  --container: 72.5rem;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --section-y: clamp(3.5rem, 8vw, 6rem);
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* Border radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-pill: 999px;
+
+  /* Borders and graphics */
+  --border-width: 1px;
+  --route-width: 2px;
+
+  /* Shadows */
+  --shadow-soft: 0 0.5rem 1.5rem rgb(24 51 74 / 8%);
+
+  /* Accessibility */
+  --tap-min: 44px;
+  --focus-width: 3px;
+  --focus-offset: 3px;
+  --focus-light: var(--navy);
+  --focus-dark: var(--white);
+
+  /* Animations */
+  --duration-fast: 180ms;
+  --duration-base: 250ms;
+  --duration-slow: 400ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+}
+
+
+/* =================================
+   03. BASE
+================================= */
+
+
+/* =================================
+   04. COMPONENTS
+================================= */
+
+
+/* =================================
+   05. HEADER
+================================= */
+
+
+/* =================================
+   06. HERO
+================================= */
+
+
+/* =================================
+   07. TRAVEL SCENARIOS
+================================= */
+
+
+/* =================================
+   08. BENEFITS
+================================= */
+
+
+/* =================================
+   09. COURSE OVERVIEW
+================================= */
+
+
+/* =================================
+   10. LEARNING METHOD
+================================= */
+
+
+/* =================================
+   11. COURSE CURRICULUM
+================================= */
+
+
+/* =================================
+   12. COURSE PREVIEW
+================================= */
+
+
+/* =================================
+   13. INSTRUCTOR
+================================= */
+
+
+/* =================================
+   14. OFFER
+================================= */
+
+
+/* =================================
+   15. GUARANTEE
+================================= */
+
+
+/* =================================
+   16. FAQ
+================================= */
+
+
+/* =================================
+   17. FINAL CTA
+================================= */
+
+
+/* =================================
+   18. FOOTER
+================================= */
+
+
+/* =================================
+   19. RESPONSIVE
+================================= */
