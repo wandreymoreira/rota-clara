@@ -79,9 +79,6 @@
     sections.forEach((section) => observer.observe(section));
   }
 
-  // Ano atual no rodapé
-  const year = document.getElementById("year");
-  if (year) year.textContent = new Date().getFullYear();
 })();
 
 

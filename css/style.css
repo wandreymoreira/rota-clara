@@ -180,6 +180,29 @@ html {
   overflow: hidden;
 }
 
+/* =========================================
+   BTN (coral = só ação principal)
+   ========================================= */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--tap-min);
+  padding: 0.65rem 1.25rem;
+  background: var(--coral);
+  color: var(--navy);
+  font-family: var(--font-body);
+  font-weight: var(--fw-semibold);
+  text-decoration: none;
+  border-radius: var(--radius-md);
+  transition: background var(--duration-base) var(--ease-standard);
+}
+
+.btn:hover {
+  background: var(--coral-hover);
+}
+
 .header {
   position: sticky;
   top: 0;
@@ -391,144 +414,122 @@ html {
 ================================= */
 
 
-/* =================================
-   16. FOOTER
-================================= */
+/* =========================================
+   FOOTER · Rota Clara
+   Depende do reset e das variáveis (:root) do projeto.
+   ========================================= */
+
+/* Fundo navy: usa o foco claro para ficar visível */
+.footer a:focus-visible {
+  outline: var(--focus-width) solid var(--focus-dark);
+  outline-offset: var(--focus-offset);
+}
+
+/* =========================================
+   FOOTER · MOBILE (base)
+   ========================================= */
 .footer {
-  padding-top: clamp(2.5rem, 1.5rem + 4vw, 4rem);
-  background: var(--footer-bg);
-  color: var(--footer-text);
+  background: var(--navy);
+  color: var(--line);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  padding-block: var(--space-7) var(--space-5);
 }
 
 .footer__container {
-  max-width: var(--container-width);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  max-width: var(--container);
   margin-inline: auto;
   padding-inline: var(--gutter);
 }
 
 .footer__top {
-  display: grid;
-  gap: clamp(2rem, 1rem + 3vw, 3rem);
-  padding-bottom: clamp(2rem, 1rem + 3vw, 3rem);
-  border-bottom: 1px solid var(--footer-border);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
 }
 
 /* Marca */
 .footer__brand {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 1rem;
+  gap: var(--space-3);
+  max-width: 24rem;
 }
 
 .footer__logo {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-size: clamp(1.15rem, 1.05rem + 0.5vw, 1.4rem);
-  font-weight: 700;
-  color: var(--footer-title);
-}
-
-.footer__logo-icon {
-  color: var(--footer-accent);
-}
-
-.footer__logo-text {
-  line-height: 1;
-}
-
-.footer__description {
-  max-width: 28rem;
-  font-size: 0.95rem;
-}
-
-/* Redes sociais */
-.footer__social {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-}
-
-.footer__social-link {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  width: 2.5rem;
-  height: 2.5rem;
-  color: var(--footer-title);
-  border: 1px solid var(--footer-border);
-  border-radius: 50%;
-  transition: background var(--transition), border-color var(--transition);
+  align-self: flex-start;
+  gap: var(--space-2);
+  min-height: var(--tap-min);
+  font-family: var(--font-head);
+  font-size: clamp(1.15rem, 1.05rem + 0.5vw, 1.4rem);
+  font-weight: var(--fw-bold);
+  color: var(--white);
+  text-decoration: none;
 }
 
-.footer__social-link:hover {
-  background: var(--color-primary);
-  border-color: var(--color-primary);
+.footer__logo-icon { flex: none; }
+.footer__logo-text { line-height: 1; }
+
+.footer__text {
+  color: var(--line);
 }
 
-/* Colunas de links: quebram sozinhas conforme o espaço disponível */
-.footer__links {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
-  gap: 2rem;
-}
-
-.footer__title {
-  margin-bottom: 1rem;
-  font-size: 1rem;
-  font-weight: 600;
-  color: var(--footer-title);
-}
-
+/* Links */
 .footer__list {
-  display: grid;
-  gap: 0.75rem;
-}
-
-.footer__item--contact {
   display: flex;
-  align-items: flex-start;
-  gap: 0.75rem;
-}
-
-.footer__icon {
-  width: 1rem;
-  margin-top: 0.3rem;
-  color: var(--footer-accent);
+  flex-direction: column;
+  list-style: none;
+  padding-left: 0;
 }
 
 .footer__link {
-  color: var(--footer-text);
-  transition: color var(--transition);
+  display: flex;
+  align-items: center;
+  min-height: var(--tap-min);
+  color: var(--white);
+  text-decoration: none;
+  transition: color var(--duration-base) var(--ease-standard);
 }
 
 .footer__link:hover {
-  color: var(--footer-title);
+  color: var(--line);
+  text-decoration: underline;
+  text-decoration-color: var(--teal);
+  text-decoration-thickness: var(--route-width);
+  text-underline-offset: 0.35em;
 }
 
-.footer__link:focus-visible,
-.footer__social-link:focus-visible {
-  outline-color: var(--footer-title);
-}
-
-/* Barra inferior */
-.footer__bottom {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1rem;
-  padding-block: 1.5rem;
-  font-size: 0.875rem;
-  text-align: center;
-}
-
+/* Aviso legal */
 .footer__legal {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.5rem 1.5rem;
+  padding-top: var(--space-4);
+  font-size: var(--fs-small);
+  color: var(--line);
+  border-top: var(--border-width) solid var(--grey);
 }
+
+/* =========================================
+   TABLET PEQUENO (≥ 768px)
+   Links lado a lado
+   ========================================= */
+@media (min-width: 768px) {
+  .footer {
+    padding-block: var(--space-8) var(--space-6);
+  }
+
+  .footer__list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: var(--space-6);
+  }
+}
+
+
 
 
 /* =================================
@@ -614,6 +615,17 @@ html {
   }
 
   .header__cta { align-self: auto; }
+
+  .footer__container {
+    gap: var(--space-6);
+  }
+
+  .footer__top {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: var(--space-6);
+  }
 }
 
 /* =========================================
@@ -643,10 +655,14 @@ html {
     transition: none;
   }
 
-  .footer__top {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
-    gap: clamp(3rem, 1rem + 4vw, 5rem);
+  .footer {
+    padding-block: var(--space-9) var(--space-7);
   }
+
+  .footer__list {
+    column-gap: var(--space-7);
+  }
+
 
 }
 
