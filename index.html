@@ -1,17 +1,18 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rota Clara Idiomas</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="assets/favicon/favicon.svg" type="image/x-icon">
 </head>
 <body>
     <header class="header" id="header">
   <div class="header__container">
 
     <!-- Logo -->
-    <a href="#inicio" class="header__logo" aria-label="Rota Clara, página inicial">
+    <a href="#hero" class="header__logo" aria-label="Rota Clara, página inicial">
       <svg class="header__logo-icon" width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
         <path d="M14 5h20a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-9l-7 6v-6h-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4z" stroke="#18334A" stroke-width="2" stroke-linejoin="round"/>
         <path d="M3 35c6 0 8-6 13-9" stroke="#2F8C83" stroke-width="2" stroke-linecap="round"/>
@@ -22,6 +23,15 @@
 
     <!-- Navegação -->
     <nav class="header__nav" id="nav" aria-label="Navegação principal">
+      <!-- Logo -->
+    <a href="#hero" class="header__logo-nav" aria-label="Rota Clara, página inicial">
+      <svg class="header__logo-icon" width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <path d="M14 5h20a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-9l-7 6v-6h-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4z" stroke="#18334A" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M3 35c6 0 8-6 13-9" stroke="#2F8C83" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="3.5" cy="35" r="2.5" fill="#2F8C83"/>
+      </svg>
+      <span class="header__logo-text">Rota Clara</span>
+    </a>
       <ul class="header__list">
         <li class="header__item"><a href="#curso" class="header__link">O curso</a></li>
         <li class="header__item"><a href="#conteudo" class="header__link">O que você vai aprender</a></li>
@@ -49,10 +59,28 @@
 </header>
     <main>
         
-      <section class="hero">
+      <section id="hero" class="hero">
 
         <div class="hero__container">
           
+          <div class="hero__content">
+
+            <p class="hero__eyebrow">Curso online de inglês para viagens</p>
+            <h1 class="hero__title">Saiba o que dizer nas situações mais comuns da sua viagem</h1>
+            <p class="hero__text">Inglês prático para aeroportos, hotéis, restaurantes e situações do dia a dia, pensado para quem está no nível iniciante ou básico.</p>
+            <a href="" class="btn">Quero conhecer o curso</a>
+
+          </div>
+
+          <figure class="hero__media">
+            <img src="assets/img/01-hero-aeroporto-3x2_mini.webp" alt="" class="hero__img">
+
+            <div class="hero__container-bubbles">
+              <p class="hero__bubbel--pt">Qual é o portão?</p>
+              <p class="hero__bubbel--en" lang="en">Which gate is it?</p>
+            </div>
+          </figure>
+
         </div>
 
       </section>
@@ -67,7 +95,7 @@
 
       <!-- Marca -->
       <div class="footer__brand">
-        <a href="#inicio" class="footer__logo" aria-label="Rota Clara, voltar ao topo">
+        <a href="hero" class="footer__logo" aria-label="Rota Clara, voltar ao topo">
           <svg class="footer__logo-icon" width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
             <path d="M14 5h20a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-9l-7 6v-6h-4a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
             <path d="M3 35c6 0 8-6 13-9" stroke="#2F8C83" stroke-width="2" stroke-linecap="round"/>
