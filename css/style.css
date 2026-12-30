@@ -533,7 +533,79 @@ html {
 /* =================================
    05. TRAVEL SCENARIOS
 ================================= */
+.problema {
+  background-color: var(--white);
+  padding-block: var(--section-y);
+}
 
+.problem__container {
+    display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.problem__title {
+
+}
+
+.problem__list {
+
+}
+
+.problem__item {
+
+}
+
+.problem__scene {
+
+}
+
+.problem__media {
+
+}
+
+.problem__image {
+
+}
+
+.bubbles {
+
+}
+
+.bubble--en {
+
+}
+
+.bubble--pt {
+
+}
+
+.problem__place {
+
+}
+
+.problem__text {
+
+}
+
+.problem__answer {
+
+}
+
+.problem__summary {
+
+}
+
+.phrase {
+
+}
+
+.problem__translation {
+
+}
 
 /* =================================
    06. BENEFITS
