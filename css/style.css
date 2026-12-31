@@ -534,12 +534,14 @@ html {
 /* =================================
    05. TRAVEL SCENARIOS
 ================================= */
-.problema {
+.problem {
   background-color: var(--white);
   padding-block: var(--section-y);
 }
 
 .problem__container {
+  display: flex;
+  flex-direction: column;
   gap: var(--space-6);
   max-width: var(--container);
   margin-inline: auto;
@@ -547,45 +549,35 @@ html {
 }
 
 .problem__title {
-  margin-bottom: var(--space-3);
-     color: var(--navy);
-    font-family: var(--font-head);
-    font-size: var(--fs-h2);
-    font-weight: var(--fw-bold);
-    line-height: var(--lh-tight);
+  color: var(--navy);
+  font-family: var(--font-head);
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
 }
 
 .problem__list {
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--space-6);
-  
-  
+  padding-left: 0;
+  list-style: none;
 }
 
 .problem__item {
-  margin-bottom: var(--space-6);
-  list-style: none;
+min-width: 0;
   
-  
-}
-
-.problem__scene {
-
 }
 
 .problem__media {
   position: relative;
-    width: 100%;
-    aspect-ratio: 4 / 5;
-    overflow: hidden;
-    border-radius: var(--radius-md);
-    min-width: 0;
-    margin-top: var(--space-2);
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: var(--radius-md);
 }
 
 .problem__image {
-  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -594,49 +586,47 @@ html {
 
 .bubbles {
 position: absolute;
+  inset-inline: var(--space-4);
   bottom: var(--space-4);
-  left: var(--space-4);
-  right: var(--space-4);
   z-index: 2;
   display: flex;
   flex-direction: column;
-  flex-wrap: wrap;
-  gap: var(--space-3);
   align-items: flex-start;
+  gap: var(--space-2);;
+}
+
+.bubble {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius);
+  font-weight: var(--fw-bold);
+  box-shadow: var(--shadow-soft);
 }
 
 .bubble--en {
-  padding: var(--space-4);
-    background-color: var(--navy);
-    color: var(--white);
-    font-weight: var(--fw-bold);
-  border-radius: var(--radius);
-  font-size: var(--fs-en-balloon);
-  box-shadow: var(--shadow-soft);
   align-self: flex-end;
-  font-family: var(--font-body);
+  background-color: var(--navy);
+  color: var(--white);
+  font-family: var(--font-head);
+  font-size: clamp(1.125rem, 1rem + 0.6vw, 1.5rem);
+  line-height: var(--lh-tight);
 }
 
 .bubble--pt {
-  position: relative;
-    padding: var(--space-4);
-    background-color: var(--white);
-    color: var(--grey);
-    font-weight: var(--fw-bold);
-  border-radius: var(--radius);
-  font-size: var(--fs-body);
+  background-color: var(--white);
+  color: var(--navy);
   font-family: var(--font-body);
-  box-shadow: var(--shadow-soft);
-  bottom: var(--space-2);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
 }
 
 .problem__place {
-  margin: var(--space-3) 0;
-     color: var(--navy);
-    font-family: var(--font-head);
-    font-size: var(--fs-h3);
-    font-weight: var(--fw-bold);
-    line-height: var(--lh-heading);
+  margin-top: var(--space-4);
+  margin-bottom: var(--space-2);
+  color: var(--navy);
+  font-family: var(--font-head);
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-heading);
 
 }
 
@@ -648,46 +638,51 @@ position: absolute;
      font-weight: var(--fw-medium);
 }
 
-.problem__answer {
-  padding: var(--space-3) var(--space-4);
-  
-}
-
 .problem__summary {
-  cursor: pointer;
-  list-style: none;
-  font-family: var(--font-body);
-  font-size: var(--fs-small);
-  color: var(--teal-text);
-  font-weight: var(--fw-bold);
-  text-decoration: underline;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  min-height: var(--tap-min);
+  padding-block: var(--space-2);
+  color: var(--teal-text);
+  font-family: var(--font-body);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-bold);
+  text-decoration: underline;
+  list-style: none;
+  cursor: pointer;
 }
 
 .problem__summary::-webkit-details-marker {
   display: none;
 }
 
+.problem__summary:focus-visible {
+  outline: var(--focus-width) solid var(--focus-light);
+  outline-offset: var(--focus-offset);
+  border-radius: var(--radius-sm);
+}
+
 .problem__reply {
   margin-top: var(--space-3);
   padding-top: var(--space-3);
-  border-top: 1px solid #e2e8f0;
+  border-top: var(--border-width) solid var(--line);
 }
 
 .phrase {
+  margin-bottom: var(--space-1);
+  color: var(--navy);
   font-family: var(--font-head);
   font-size: var(--fs-body);
-  color: var(--navy);
   font-weight: var(--fw-bold);
   line-height: var(--lh-body);
-  margin-bottom: var(--space-1);
 }
 
 .problem__translation {
 color: var(--grey);
-  font-size: 0.95rem;
+  font-family: var(--font-body);
+  font-size: var(--fs-small);
+  line-height: var(--lh-body);
 }
 
 /* =================================
