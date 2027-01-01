@@ -91,6 +91,7 @@ a {
   --grey: #536575;
   --line: #E5E9E6;
   --border-strong: #7D8D87;
+  --teal-soft: #BFE0DB;
 
   /* Typography */
   --font-head: "Manrope", system-ui, sans-serif;
@@ -449,7 +450,7 @@ html {
   }
 
   .hero__eyebrow {
-    margin-bottom: var(--space-3);
+  margin-bottom: var(--space-3);
   color: var(--teal-text);
   font-family: var(--font-body);
   font-size: var(--fs-small);
@@ -759,7 +760,193 @@ color: var(--grey);
 /* =================================
    07. COURSE OVERVIEW
 ================================= */
+  .solution {
+  background-color: var(--white);
+  padding-block: var(--section-y);
+}
 
+.solution__container {
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.solution__header {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+.solution__title {
+  color: var(--navy);
+  font-family: var(--font-head);
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+}
+
+.solution__intro {
+  color: var(--grey);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-body);
+}
+
+.solution__lead {
+  margin-top: var(--space-7);
+  padding-bottom: var(--space-6);
+  border-bottom: var(--border-width) solid var(--line);
+}
+
+.eyebrow {
+  margin-bottom: var(--space-3);
+  color: var(--teal-text);
+  font-family: var(--font-body);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-semibold);
+}
+
+.solution__lead .phrase {
+  font-size: var(--fs-phrase);
+  line-height: var(--lh-tight);
+}
+
+.solution mark {
+  background: linear-gradient(transparent 62%, var(--teal-soft) 62%);
+  color: inherit;
+  padding-inline: 0.1em;
+}
+
+.solution__translation {
+  margin-top: var(--space-2);
+  color: var(--grey);
+  font-family: var(--font-body);
+  font-size: var(--fs-small);
+  line-height: var(--lh-body);
+}
+
+.solution__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  margin-top: var(--space-6);
+}
+
+/* Linha de rota vertical */
+.solution__steps {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.solution__step {
+  position: relative;
+  padding-left: var(--space-6);
+  padding-bottom: var(--space-6);
+}
+
+.solution__step:last-child {
+  padding-bottom: 0;
+}
+
+/* Linha vertical centralizada no ponto de 1rem (16px) */
+.solution__step::before {
+  content: "";
+  position: absolute;
+  left: calc((var(--space-4) - var(--route-width)) / 2);
+  top: var(--space-1);
+  bottom: 0;
+  width: var(--route-width);
+  background-color: var(--teal);
+}
+
+.solution__step:last-child::before {
+  display: none;
+}
+
+/* Ponto de parada */
+.solution__step::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: var(--space-1);
+  width: var(--space-4);
+  height: var(--space-4);
+  border: 3px solid var(--teal);
+  border-radius: var(--radius-pill);
+  background-color: var(--white);
+}
+
+.solution__step-title {
+  margin-bottom: var(--space-2);
+  color: var(--navy);
+  font-family: var(--font-head);
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-heading);
+}
+
+.solution__step-text {
+  color: var(--grey);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+}
+
+.solution__step-text--en {
+  color: var(--navy);
+  font-family: var(--font-head);
+  font-weight: var(--fw-semibold);
+}
+
+/* Representação estática de áudio */
+.solution__audio {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.solution__audio-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--off);
+  color: var(--navy);
+  font-size: var(--fs-small);
+}
+
+.solution__wave {
+  width: 8rem;
+  height: auto;
+}
+
+/* Lacuna visual */
+.solution__blank {
+  display: inline-block;
+  width: 4.5rem;
+  border-bottom: var(--route-width) solid var(--teal);
+  transform: translateY(-0.15em);
+}
+
+/* Imagem */
+.solution__media {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+
+.solution__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
 
 /* =================================
    08. LEARNING METHOD
