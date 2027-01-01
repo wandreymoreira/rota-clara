@@ -59,36 +59,43 @@
 </header>
     <main>
         
-      <section id="hero" class="hero">
+      <!-- ============ 01 · HERO ============ -->
+<section class="hero" id="inicio">
+  <div class="hero__container">
 
-        <div class="hero__container">
-          
-          <div class="hero__content">
+    <div class="hero__content">
+      <p class="eyebrow">Curso online de inglês para viagens</p>
+      <h1 class="hero__title">Saiba o que dizer nas situações mais comuns da sua viagem.</h1>
+      <p class="hero__text">Inglês prático para aeroportos, hotéis, restaurantes e situações do dia a dia, pensado para quem está no nível iniciante ou básico.</p>
+      <a href="#curso" class="btn">Quero conhecer o curso</a>
+    </div>
 
-            <p class="hero__eyebrow">Curso online de inglês para viagens</p>
-            <h1 class="hero__title">Saiba o que dizer nas situações mais comuns da sua viagem</h1>
-            <p class="hero__text">Inglês prático para aeroportos, hotéis, restaurantes e situações do dia a dia, pensado para quem está no nível iniciante ou básico.</p>
-            <a href="" class="btn">Quero conhecer o curso</a>
+    <figure class="hero__media">
+      <img
+        src="assets/img/01-hero-aeroporto-3x2_mini.webp"
+        alt="Viajante no saguão de um aeroporto, olhando o painel de embarque"
+        width="1500"
+        height="1000"
+        fetchpriority="high"
+        decoding="async"
+        class="hero__image"
+      >
+      <div class="bubbles bubbles--lg">
+        <p class="bubble bubble--pt">Qual é o portão?</p>
+        <p class="bubble bubble--en" lang="en">Which gate is it?</p>
+      </div>
+    </figure>
 
-          </div>
+  </div>
+</section>
 
-          <figure class="hero__media">
-            <img src="assets/img/01-hero-aeroporto-3x2_mini.webp" alt="" class="hero__img">
-
-            <div class="hero__container-bubbles">
-              <p class="hero__bubbel--pt">Qual é o portão?</p>
-              <p class="hero__bubbel--en" lang="en">Which gate is it?</p>
-            </div>
-          </figure>
-
-        </div>
-
-      </section>
-      <section class="problem" id="problema">
+<!-- ============ 02 · PROBLEMA ============ -->
+<section class="problem" id="problema">
   <div class="problem__container">
     <h2 class="problem__title">Você já imaginou como seria precisar falar inglês nessas situações?</h2>
 
-    <ul class="problem__list">
+    <ul class="problem__list" role="list">
+
       <li class="problem__item">
         <article class="problem__scene">
           <figure class="problem__media">
@@ -100,10 +107,10 @@
               loading="lazy"
               class="problem__image"
             >
-            <figcaption class="bubbles">
+            <div class="bubbles">
               <p class="bubble bubble--en" lang="en">May I see your passport?</p>
               <p class="bubble bubble--pt">Posso ver seu passaporte?</p>
-            </figcaption>
+            </div>
           </figure>
 
           <h3 class="problem__place">No aeroporto</h3>
@@ -112,7 +119,7 @@
           <details class="problem__answer">
             <summary class="problem__summary">O que você responderia? Ver resposta</summary>
             <div class="problem__reply">
-              <p class="phrase" lang="en">Sure. Here you are.</p>
+              <p class="phrase problem__phrase" lang="en">Sure. Here you are.</p>
               <p class="problem__translation">Claro. Aqui está.</p>
             </div>
           </details>
@@ -130,10 +137,10 @@
               loading="lazy"
               class="problem__image"
             >
-            <figcaption class="bubbles">
+            <div class="bubbles">
               <p class="bubble bubble--en" lang="en">Do you have a reservation?</p>
               <p class="bubble bubble--pt">Você tem uma reserva?</p>
-            </figcaption>
+            </div>
           </figure>
 
           <h3 class="problem__place">No hotel</h3>
@@ -142,7 +149,7 @@
           <details class="problem__answer">
             <summary class="problem__summary">O que você responderia? Ver resposta</summary>
             <div class="problem__reply">
-              <p class="phrase" lang="en">Yes, I do. Here it is.</p>
+              <p class="phrase problem__phrase" lang="en">Yes, I do. Here it is.</p>
               <p class="problem__translation">Sim. Aqui está.</p>
             </div>
           </details>
@@ -160,10 +167,10 @@
               loading="lazy"
               class="problem__image"
             >
-            <figcaption class="bubbles">
+            <div class="bubbles">
               <p class="bubble bubble--en" lang="en">Are you ready to order?</p>
               <p class="bubble bubble--pt">Já quer fazer o pedido?</p>
-            </figcaption>
+            </div>
           </figure>
 
           <h3 class="problem__place">No restaurante</h3>
@@ -172,85 +179,87 @@
           <details class="problem__answer">
             <summary class="problem__summary">O que você responderia? Ver resposta</summary>
             <div class="problem__reply">
-              <p class="phrase" lang="en">Yes. No onions, please.</p>
+              <p class="phrase problem__phrase" lang="en">Yes. No onions, please.</p>
               <p class="problem__translation">Sim. Sem cebola, por favor.</p>
             </div>
           </details>
         </article>
       </li>
+
     </ul>
+
+    <p class="note">Frases em inglês provisórias, sujeitas a revisão linguística.</p>
   </div>
 </section>
 
-      <section class="benefits" id="benefits">
+<!-- ============ 03 · BENEFÍCIOS ============ -->
+<section class="benefits" id="beneficios">
+  <div class="benefits__container">
 
-        <div class="benefits__container">
+    <h2 class="benefits__title">Mais preparo para aproveitar cada etapa da sua viagem.</h2>
 
-          <h2 class="benefits__title">Mais preparo para aproveitar cada etapa da sua viagem</h2>
+    <ul class="benefits__list" role="list">
 
-          <ul class="benefits__list">
-
-            <li class="benefits__item">
-              <div class="benefits__info">
-                <h3 class="benefits__name">Pedir informações</h3>
-                <p class="benefits__description">Perguntar direções, horários e preços.</p>
-              </div>
-              <div class="benefits__example">
-                <p class="phrase" lang="en">Excuse me, where is the station?</p>
-                <p class="benefits__translation">Com licença, onde fica a estação?</p>
-              </div>
-            </li>
-
-            <li class="benefits__item">
-              <div class="benefits__info">
-                <h3 class="benefits__name">Conversar em hotéis</h3>
-                <p class="benefits__description">Fazer check-in, check-out e solicitar serviços.</p>
-              </div>
-              <div class="benefits__example">
-                <p class="phrase" lang="en">What time is check-out?</p>
-                <p class="benefits__translation">A que horas é o check-out?</p>
-              </div>
-            </li>
-
-            <li class="benefits__item">
-              <div class="benefits__info">
-                <h3 class="benefits__name">Fazer pedidos</h3>
-                <p class="benefits__description">Pedir refeições e comprar com mais clareza.</p>
-              </div>
-              <div class="benefits__example">
-                <p class="phrase" lang="en">I'd like this one, please.</p>
-                <p class="benefits__translation">Eu gostaria deste, por favor.</p>
-              </div>
-            </li>
-
-            <li class="benefits__item">
-              <div class="benefits__info">
-                <h3 class="benefits__name">Lidar com imprevistos</h3>
-                <p class="benefits__description">Explicar um problema e pedir ajuda.</p>
-              </div>
-              <div class="benefits__example">
-                <p class="phrase" lang="en">Can you help me, please?</p>
-                <p class="benefits__translation">Pode me ajudar, por favor?</p>
-              </div>
-            </li>
-
-            <li class="benefits__item">
-              <div class="benefits__info">
-                <h3 class="benefits__name">Iniciar conversas</h3>
-                <p class="benefits__description">Cumprimentar, se apresentar e puxar assunto.</p>
-              </div>
-              <div class="benefits__example">
-                <p class="phrase" lang="en">Hi, nice to meet you.</p>
-                <p class="benefits__translation">Oi, prazer em conhecer você.</p>
-              </div>
-            </li>
-
-
-          </ul>
-
+      <li class="benefits__item">
+        <div class="benefits__info">
+          <h3 class="benefits__name">Pedir informações</h3>
+          <p class="benefits__description">Perguntar direções, horários e preços.</p>
         </div>
+        <div class="benefits__example">
+          <p class="phrase benefits__phrase" lang="en">Excuse me, where is the station?</p>
+          <p class="benefits__translation">Com licença, onde fica a estação?</p>
+        </div>
+      </li>
 
-      </section>
+      <li class="benefits__item">
+        <div class="benefits__info">
+          <h3 class="benefits__name">Conversar em hotéis</h3>
+          <p class="benefits__description">Fazer check-in, check-out e solicitar serviços.</p>
+        </div>
+        <div class="benefits__example">
+          <p class="phrase benefits__phrase" lang="en">What time is check-out?</p>
+          <p class="benefits__translation">A que horas é o check-out?</p>
+        </div>
+      </li>
+
+      <li class="benefits__item">
+        <div class="benefits__info">
+          <h3 class="benefits__name">Fazer pedidos</h3>
+          <p class="benefits__description">Pedir refeições e comprar com mais clareza.</p>
+        </div>
+        <div class="benefits__example">
+          <p class="phrase benefits__phrase" lang="en">I’d like this one, please.</p>
+          <p class="benefits__translation">Eu gostaria deste, por favor.</p>
+        </div>
+      </li>
+
+      <li class="benefits__item">
+        <div class="benefits__info">
+          <h3 class="benefits__name">Lidar com imprevistos</h3>
+          <p class="benefits__description">Explicar um problema e pedir ajuda.</p>
+        </div>
+        <div class="benefits__example">
+          <p class="phrase benefits__phrase" lang="en">Can you help me, please?</p>
+          <p class="benefits__translation">Pode me ajudar, por favor?</p>
+        </div>
+      </li>
+
+      <li class="benefits__item">
+        <div class="benefits__info">
+          <h3 class="benefits__name">Iniciar conversas</h3>
+          <p class="benefits__description">Cumprimentar, se apresentar e puxar assunto.</p>
+        </div>
+        <div class="benefits__example">
+          <p class="phrase benefits__phrase" lang="en">Hi, nice to meet you.</p>
+          <p class="benefits__translation">Oi, prazer em conhecer você.</p>
+        </div>
+      </li>
+
+    </ul>
+
+    <p class="note">Frases em inglês provisórias, sujeitas a revisão linguística.</p>
+  </div>
+</section>
 
 <section class="solution" id="curso">
   <div class="solution__container">
