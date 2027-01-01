@@ -688,7 +688,73 @@ color: var(--grey);
 /* =================================
    06. BENEFITS
 ================================= */
+.benefits {
+  padding-block: var(--section-y);
+  background-color: var(--off);
+}
 
+.benefits__container {
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.benefits__title {
+  max-width: 25ch;
+  color: var(--navy);
+  font-family: var(--font-head);
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+}
+
+.benefits__list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: var(--space-5);
+  border-top: var(--border-width) solid var(--line);
+}
+
+.benefits__item {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3);
+  padding-block: var(--space-4);
+  border-bottom: var(--border-width) solid var(--line);
+  transition: border-bottom-color var(--duration-base) var(--ease-standard);
+}
+
+.benefits__item:hover {
+  border-bottom-color: var(--teal);
+}
+
+.benefits__name {
+  margin-bottom: var(--space-1);
+  color: var(--navy);
+  font-family: var(--font-head);
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-heading);
+}
+.benefits__example .phrase {
+  font-size: clamp(1.25rem, 1.05rem + 0.8vw, 1.75rem);
+  line-height: var(--lh-tight);
+}
+
+.benefits__description {
+  color: var(--grey);
+  font-family: var(--font-body);
+  font-size: var(--fs-small);
+  line-height: var(--lh-body);
+}
+
+.benefits__translation {
+  margin-top: var(--space-1);
+  color: var(--grey);
+  font-family: var(--font-body);
+  font-size: var(--fs-small);
+  line-height: var(--lh-body);
+}
 
 /* =================================
    07. COURSE OVERVIEW
@@ -856,6 +922,12 @@ color: var(--grey);
   
 }
 
+.benefits__item {
+  grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: var(--space-4);
+}
+
   .footer {
     padding-block: var(--space-8) var(--space-6);
   }
@@ -954,6 +1026,16 @@ color: var(--grey);
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
+
+.benefits__list {
+    margin-top: var(--space-6);
+  }
+
+  .benefits__item {
+    gap: var(--space-5);
+    padding-block: var(--space-5);
+  }
+
   
   }
 
@@ -1009,6 +1091,10 @@ color: var(--grey);
   .header__link::after,
   .btn,
   .footer__link {
+    transition: none;
+  }
+
+  .benefits__item {
     transition: none;
   }
 
